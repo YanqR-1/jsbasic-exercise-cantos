@@ -3,30 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Array in JS</title>
 </head>
 <body>
+
     <h1>Array in JS</h1>
     <p style="font-weight: bold;">Elements inside the array:</p>
+
     <table>
         <tr>
             <td>
                 <label for="elements">Item:</label>
             </td>
             <td>
-                <input type="text" name="elements" id="elements" placeholder="Enter Item ">
+                <input type="text" id="elements" placeholder="Enter Item">
             </td>
         </tr>
         <tr>
             <td></td>
             <td>
-                <button onclick="concatenate()">Input Array</button>
+                <button onclick="addItem()">Input Array</button>
                 <button onclick="clearEntries()">Clear Array</button>
             </td>
         </tr>
     </table>
-    <p id="elements"></p>
-    <p>Array:  <span id="Arr"></span></p>
+
+    <p>Array:</p>
+    <p id="Arr"></p>
+
     <script src="main.js"></script>
 </body>
 </html>
