@@ -1,14 +1,23 @@
-const elementTxt = document.getElementById("elements");
-const arrTxt = document.getElementById("arr");
+const input = document.getElementById("elements");
+const output = document.getElementById("Arr");
 
-let arr = [];
+let items = [];
 
-sum = parseInt(elementTxt.value) + parseInt(arr[i]);
-arrTxt.innerHTML = arr;
-for(let i=0; i<arr.length; i++ ) {
-    
+function addItem() {
+    const value = input.value.trim();
+
+    if (value !== "") {
+        items.push(value);
+        displayArray();
+        input.value = "";
+    }
 }
 
-elementTxt.innerHTML = arr.join("<br>");
-arrTxt.innerHTML = arr;
-console.log(arr);
+function displayArray() {
+    output.innerHTML = items.join("<br>");
+}
+
+function clearEntries() {
+    items = [];
+    output.innerHTML = "";
+}
